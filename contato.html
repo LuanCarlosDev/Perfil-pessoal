@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Entre em contato com Luan Carlos Costa Ferreira — Envie uma mensagem ou acesse os links de redes sociais.">
+  <meta name="author" content="Luan Carlos Costa Ferreira">
+  <title>Contato — Luan Carlos</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-logo">Luan<span>Carlos</span></a>
+      <ul class="navbar-menu" id="navMenu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="habilidades.html">Habilidades</a></li>
+        <li><a href="contato.html" class="active">Contato</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Abrir Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h1 class="section-title">Fale <span>Comigo</span></h1>
+      <p class="section-subtitle">Tem um projeto em mente, uma proposta de trabalho ou alguma dúvida? Envie uma mensagem!</p>
+
+      <div class="contact-grid">
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="formNome">Nome Completo</label>
+            <input type="text" id="formNome" name="nome" placeholder="Seu nome completo" required>
+            <span class="error-message">Por favor, insira o seu nome completo.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="formEmail">E-mail de Contato</label>
+            <input type="email" id="formEmail" name="email" placeholder="seuemail@exemplo.com" required>
+            <span class="error-message">Por favor, insira um e-mail válido (ex: nome@dominio.com).</span>
+          </div>
+
+          <div class="form-group">
+            <label for="formAssunto">Assunto</label>
+            <input type="text" id="formAssunto" name="assunto" placeholder="Qual o motivo do contato?" required>
+            <span class="error-message">Por favor, informe o assunto da mensagem.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="formMensagem">Mensagem</label>
+            <textarea id="formMensagem" name="mensagem" placeholder="Escreva os detalhes da sua mensagem aqui..." required></textarea>
+            <span class="error-message">Por favor, digite o conteúdo da sua mensagem.</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            <i class="fas fa-paper-plane"></i> Enviar Mensagem
+          </button>
+
+          <div class="form-success" id="formSuccess">
+            <p><i class="fas fa-check-circle"></i> Mensagem enviada com sucesso! Entrarei em contato em breve.</p>
+          </div>
+        </form>
+
+        <div class="contact-info-section">
+
+          <div class="contact-map">
+            <iframe
+              title="Localização em Aracaju - SE"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125082.84199685889!2d-37.12454565!3d-10.911098949999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x71ab1b0db3a7515%3A0x2d36040d3dd787ce!2sAracaju%2C%20SE!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+          <div class="contact-links">
+            <a href="https://github.com/LuanCarlosDev" target="_blank" rel="noopener" class="contact-link-item">
+              <span class="link-icon"><i class="fab fa-github"></i></span>
+              <span class="link-text">GitHub (LuanCarlosDev)</span>
+            </a>
+            
+            <a href="https://www.linkedin.com/in/luan-carlos-costa-ferreira-003a16415" target="_blank" rel="noopener" class="contact-link-item">
+              <span class="link-icon"><i class="fab fa-linkedin-in"></i></span>
+              <span class="link-text">LinkedIn</span>
+            </a>
+            
+            <a href="mailto:luancarloscosta.dev@gmail.com" class="contact-link-item">
+              <span class="link-icon"><i class="fas fa-envelope"></i></span>
+              <span class="link-text">luancarloscosta.dev@gmail.com</span>
+            </a>
+            
+            <a href="https://wa.me/5579981295190?text=Olá,%20Luan!%20Vi%20o%20seu%20portfólio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener" class="contact-link-item">
+              <span class="link-icon"><i class="fab fa-whatsapp"></i></span>
+              <span class="link-text">+55 (79) 98129-5190</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 <a href="index.html">Luan Carlos</a>. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

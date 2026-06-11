@@ -86,4 +86,64 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   }
 
+  var contactForm = document.getElementById('contactForm');
+
+  if (contactForm) {
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      var isValid = true;
+      var nome = document.getElementById('formNome');
+      var email = document.getElementById('formEmail');
+      var assunto = document.getElementById('formAssunto');
+      var mensagem = document.getElementById('formMensagem');
+      var successBox = document.getElementById('formSuccess');
+
+      var formInputs = contactForm.querySelectorAll('input, textarea');
+      for (var n = 0; n < formInputs.length; n++) {
+        formInputs[n].classList.remove('error');
+      }
+
+      if (nome && nome.value.trim() === '') {
+        nome.classList.add('error');
+        isValid = false;
+      }
+
+      var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (email && (email.value.trim() === '' || !emailRegex.test(email.value.trim()))) {
+        email.classList.add('error');
+        isValid = false;
+      }
+
+      if (assunto && assunto.value.trim() === '') {
+        assunto.classList.add('error');
+        isValid = false;
+      }
+
+      if (mensagem && mensagem.value.trim() === '') {
+        mensagem.classList.add('error');
+        isValid = false;
+      }
+
+      if (isValid) {
+        contactForm.reset();
+        
+        if (successBox) {
+          successBox.classList.add('show');
+          
+          setTimeout(function () {
+            successBox.classList.remove('show');
+          }, 5000);
+        }
+      }
+    });
+
+    var formFields = contactForm.querySelectorAll('input, textarea');
+    for (var p = 0; p < formFields.length; p++) {
+      formFields[p].addEventListener('input', function () {
+        this.classList.remove('error');
+      });
+    }
+  }
+
 });
