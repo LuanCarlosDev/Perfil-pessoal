@@ -4,11 +4,12 @@ Este repositório contém a página web de perfil pessoal e portfólio profissio
 
 ## Estrutura do Site
 
-O portfólio está estruturado em três páginas de navegação integrada:
+O portfólio está estruturado em quatro páginas de navegação integrada:
 
-1. **Início (index.html)**: Contém a apresentação do perfil profissional, dados de contato e links diretos para redes sociais (GitHub, LinkedIn, E-mail e WhatsApp).
+1. **Início (index.html)**: Contém a apresentação do perfil profissional, dados biográficos curtos e links de redes sociais.
 2. **Portfólio (portfolio.html)**: Galeria com renderização interativa através de iframes dos quatro mini-projetos acadêmicos desenvolvidos no curso.
 3. **Habilidades (habilidades.html)**: Apresentação das competências técnicas organizadas em badges de tecnologias dominadas.
+4. **Contato (contato.html)**: Formulário de envio de mensagens com validação JavaScript, links de mídias de comunicação direta e mapa de localização via Google Maps.
 
 ## Projetos Integrados no Portfólio
 
